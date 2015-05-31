@@ -1,4 +1,4 @@
-====== About Fusion Ticket ======
+=== About Fusion Ticket ===
 
 ===== It's all about PHP My Ticket =====
 
