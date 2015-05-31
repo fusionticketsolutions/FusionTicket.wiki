@@ -8,32 +8,31 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [[about|About FusionTicket]]
 * [[Versions|Version Information]]
 * [[Install|Installation]]
-* [[Requirements|Requirements] 
+* [[Requirements|Requirements]]
 * [[Upgrade|Upgrade]]
-* [[Full Installation 
+* [[Full Installation]] 
 * [[Problems|Problems]]
 * [[startup|Set up your system]]
 
 == Configurate ==
-* [[Login
+* [[Login|Login]]
 * [[configuration|Configuration settings]]
 * [[User Management - Special users to administer the system
 * [[templates|Templates]] - Design your own visual layer
-* [[order handling|Order Handling]]
+* [[handlings]] - Order Handling
 * [[Quick Start]] - An overview for the first time user
-* [[Chronology of an Event 
-* [[The Event 
-* [[Shop online 
-* [[View and Process Orders 
-* [[The Box Office (pos) 
-* [[Ticket Taker 
-* [[After the Event 
+* [[Chronology]] - Chronology of an Event
+* [[The Event]] 
+* [[Shop online]] 
+* [[View and Process Orders ]]
+* [[The Box Office (pos)]] 
+* [[Ticket Taker]] 
+* [[After the Event]] 
 * [[Admin]] - Admin Control Panel 
 * [[POS]] - Point of sale or Box Office
 * [[Shop]] - Online Interface
 * [[TicketTakers]] - Control Interface for accepting tickets
-* [[Setup
-* Hardware Requirements
+* [[Setup]]
 * Online Ticket Control
 * Offline Ticket control
 * Advanced Coding
@@ -45,10 +44,10 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [[KnownProblems]] - Known Problems
 * [[Glossary]] - A list of word usage
 * [[Tips and Tricks]] 
-* Seat Charts usage
-* Seatmap creation
-* Ticket Templates
-* Discounts
+* [[Seat Charts usage]]
+* [[Seatmap creation]]
+* [[Ticket Templates]]
+* [[Discounts]]
 
 ====== Developers Wiki ======
 * [[new_framework|New Framework]]
