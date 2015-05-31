@@ -1,4 +1,4 @@
-====== Installation ======
+= Installation =
 
 Before installing or upgrading FusionTicket, it is advised to read these instructions. Specially before upgrading it would be a safe thing to try it on a test-site with a copy of your actual database. We can't be held responsible for the lost of any information at any time! Using FusionTicket is at your own risk.
 
@@ -7,7 +7,7 @@ Before installing or upgrading FusionTicket, it is advised to read these instruc
 * [[#upgrade to a new version|Update procedure]]
 * [[#problems|Known problems]]
 
-===== Requirements =====
+== Requirements ==
 
 The server must have these programs/settings to run Fusion Ticket:
 * PHP version =>5.3.1, tested with 5.3.18. We do NOT support: PHP < 5.2.1 or > 5.4.0
@@ -34,7 +34,7 @@ If there are any problems with the above requirements, or the web host, contact 
 
 [[#installation|[top]]]
 
-===== Full Installation =====
+== Full Installation ==
 
 FusionTicket doesn't use prefixes in his database table names, which means you will need a clean, empty database to install. It will not install if there are existing tables in the database. We advise to try and play with it before using live!
 
@@ -51,7 +51,7 @@ FusionTicket doesn't use prefixes in his database table names, which means you w
 
 [[#installation|[top]]]
 
-===== Upgrade to a new version =====
+== Upgrade to a new version ==
 
 If you have an existing Fusionticket installation, you can upgrade it to the latest version by following this procedure.
 
@@ -95,8 +95,8 @@ Done! You should be ready to use the new version. Make an overview of the admin 
 
 [[#installation|[top]]]
 
-===== Problems =====
-Please see the article on [[knownproblems|Known Problems]].
+== Problems ==
+Please see the bug and issues manager at [[http://mantis.fusionticket.org/roadmap_page.php|Known Problems]].
 
 [[#installation|[top]]]
 
