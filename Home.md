@@ -7,7 +7,7 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [About FusionTicket](about)
 * [Version Information](Versions)
 * [Installation](Install)
-  * [[Requirements]]
+  * [Requirements](Requirements)
 * [[Upgrade|Upgrade]]
 * [[Full Installation]] 
 * [[Problems|Problems]]
