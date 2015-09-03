@@ -1,1 +1,1 @@
-[[home|go back to home]]
+[home](go back to home)
