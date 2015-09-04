@@ -1,1 +1,1 @@
-Please see the bug and issues manager at [Known Problems](http://mantis.fusionticket.org/roadmap_page.php).
+Please see the bug and issues manager at [Known problems](http://mantis.fusionticket.org/roadmap_page.php).
