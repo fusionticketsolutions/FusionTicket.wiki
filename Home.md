@@ -8,10 +8,10 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [Version Information](Versions)
 * [Installation](Install)
   * [Requirements](Requirements)
-* [[Upgrade|Upgrade]]
-* [[Full Installation]] 
-* [[Problems|Problems]]
-* [[startup|Set up your system]]
+* [Upgrade](Upgrade)
+* [Full Installation]()
+* [Problems|Problems]()
+* [Set up your system](startup)
 
 == Configurate ==
 * [[Login|Login]]
