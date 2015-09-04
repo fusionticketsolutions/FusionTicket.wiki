@@ -17,27 +17,24 @@ Add all your common ticket-site details here. This information will be used on t
 
 At the end, select the price currency and optional logo. The logo will be uploaded into the ../files/ directory.
 
-[top](#configuration options)
-
 ## Common
 
 Set some site- and country-specific settings in this part.
 
   * **Security:**
-  * **Create SEO URL's:** Use Search Engine Optimized Url's to increase your ranking in the search result pages
-  * **Theme name:** Select the desired template for the webshop
-  * **Time format:** Select the desired time notation for the site and templates
-  * **Date format:** Select the date notation for the site and templates
-  * **Time zone:** Adjust time to local zone
-  * **PDF papersize:** Select the paperformat for creation of the PDF's
-  * **Orientation:** Select paper orientation
+  * **Create SEO URL's:** Use Search Engine Optimized Url's to increase your ranking in the search result pages.
+  * **Theme name:** Select the desired template for the webshop.
+  * **Time format:** Select the desired time notation for the site and templates.
+  * **Date format:** Select the date notation for the site and templates.
+  * **Time zone:** Adjust time to local zone.
+  * **PDF papersize:** Select the paperformat for creation of the PDF's.
+  * **Orientation:** Select paper orientation.
   * **System Online:** General on/off setting of the webshop and pos, can be used to lock the site while running a maintenance or update.
   * **Off-line message** When system is offline, this message will be showed on the homepage of the site. It's possible to use HTML coding in this field to add images and styles.
   * **Trace-On**
   * **Run as Demo**
 
-[[#configuration options|[top]]]
-=====  Auto-cleanup  =====
+## Auto-cleanup
 
 When users order tickets, the system locks the places in the database while they are continuing the wizard, preventing other users from ordering the same places again. If the order isn't completed with success (browser closed, time-out, not paid on time, ...), the tickets will be automatically released after some time and re-offered for sale. Set the cleaning param's here.
 
