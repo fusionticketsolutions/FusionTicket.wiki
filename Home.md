@@ -14,8 +14,8 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [Set up your system](startup)
 
 ## Configurate
-* [[Login|Login]]
-* [[configuration|Configuration settings]]
+* [Login]lLogin)
+* [Configuration settings](configuration)
 * [[User Management]] - Special users to administer the system
 * [[templates|Templates]] - Design your own visual layer
 * [[handlings]] - Order Handling
