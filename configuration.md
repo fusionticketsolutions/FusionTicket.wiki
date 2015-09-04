@@ -63,19 +63,17 @@ FusionTicket provides different modes of login for users ordering tickets. You c
   * **Switch to Alt. payment:** Time for changing the order handling; few hours before the beginning of the event, some payment handlings aren't useful to apply or can cause issues at the entrance check. At this time the primary payment handling will expire and the Alt. Payment Handling takes over. Use this as general default setting, but specific Alt. Payment Handling can also be set in the Event configuration page. The amount of time, set in minutes (2880 = 48 hours), will only affects Order Handling when “Alt Handling Method” is selected. 
   * **Reservation time:** The amount of time, in minutes, to leave the "Reserve" button on the check out page. The Reserve button allows people to reserve tickets and pay for them in the future. Not to be confused with Reservation Time which is set in the Order Handling section.
 
-[[#configuration options|[top]]]
-=====  Upload settings  =====
+## Upload settings
 
 Set media restrictions when they are used in the Event configuration page here.
 
   * **Permitted Uploads:** Add all permitted file-types to upload to the ../files/ path. Separate them with a semicolon ';'.
-  * **File Mode:**
+  * **File Mode**
   * **Maximum Size:** Maximum file-size allowed to upload
   * **Maximum Width:** Maximum picture width allowed
   * **Maximum Height:** Maximum picture height allowed
 
-[[#configuration options|[top]]]
-=====  Mail settings  =====
+## Mail settings
 
 Change the SMTP mailing settings here. When empty, FusionTicket will use the php mailer class to send registration and confirmation emails
 
@@ -88,8 +86,7 @@ Change the SMTP mailing settings here. When empty, FusionTicket will use the php
     * **SSL:** Secure Socket Layer encryption used
     * **TSL:** Transport Layer Security encryption used
 
-[[#configuration|[top]]]
-=====  Language  =====
+## Language
 
 By default, FusionTicket will be installed in english version. You can change the language in this topic.
 
@@ -98,8 +95,7 @@ By default, FusionTicket will be installed in english version. You can change th
   * **Event type:** Add all possible types of events that your site will sale tickets for. You can select the type from a listing when creating an Event.
   * **Event Group:** Split your events in categories by creating groups here. You can select the group from a list in the Event configuration pages.
 
-[[#configuration options|[top]]]
-=====  Google ads  =====
+## Google ads
 
 The template has two vertical bars with Google advertisements in it. When you have your own Google advertisement account, you need to set the configuration here. If you clear all these fields, the ads will be removed from the template.
 
