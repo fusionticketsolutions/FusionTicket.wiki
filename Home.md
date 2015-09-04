@@ -5,15 +5,15 @@ Fusion Ticket is open source online ticketing / advanced sales software for any 
 This is the main Fusion Ticket Wiki Please add as much documentation as possible under the following sections:
 ## Beginning
 * [About FusionTicket](about)
-* [Version information](Versions)
-* [Installation](Install)
-  * [Requirements](Requirements)
-* [Upgrade](Upgrade)
-* [Full Installation](Full installation)
-* [Problems](Problems)
+* [Version information](versions)
+* [Installation](install)
+  * [Requirements](requirements)
+* [Upgrade](upgrade)
+* [Full Installation](full installation)
+* [Problems](problems)
 * [Set up your system](startup)
 
-== Configurate ==
+## Configurate
 * [[Login|Login]]
 * [[configuration|Configuration settings]]
 * [[User Management]] - Special users to administer the system
@@ -48,7 +48,7 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [[Ticket Templates]]
 * [[Discounts]]
 
-== Developers Wiki ==
+## Developers Wiki
 * [[new_framework|New Framework]]
 * [[New_adminmanagment|New AdminManagment]] 
 * [[Handling_Management|Handling Management]]
