@@ -4,7 +4,3 @@ Before installing or upgrading FusionTicket, it is advised to read these instruc
 * [New installation procedure](https://github.com/fusionticketsolutions/fusionticket/wiki/full installation)
 * [Update procedure](https://github.com/fusionticketsolutions/fusionticket/wiki/upgrade)
 * [Known problems](https://github.com/fusionticketsolutions/fusionticket/wiki/problems)
-
-[zomaar](https://github.com/fusionticketsolutions/fusionticket/wiki/requirements)
-
-[link to Google!](http://google.com)
