@@ -1,4 +1,3 @@
-= Versions =
 Fusion Ticket (FT) is currently in BETA phase. This means we are still in the research, development, and testing process and the product is not ready for a Final Production Release. 
 
 Releases are numbered accordingly:
