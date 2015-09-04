@@ -10,7 +10,7 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
   * [Requirements](Requirements)
 * [Upgrade](Upgrade)
 * [Full Installation](Full installation)
-* [Problems|Problems]()
+* [Problems](Problems)
 * [Set up your system](startup)
 
 == Configurate ==
