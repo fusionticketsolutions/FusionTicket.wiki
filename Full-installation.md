@@ -1,6 +1,6 @@
 FusionTicket doesn't use prefixes in his database table names, which means you will need a clean, empty database to install. It will not install if there are existing tables in the database. We advise to try and play with it before using live!
 
-- Create new database using your host control panel or a MySQL client like [[http://www.phpmyadmin.net|phpMyAdmin]] and create an empty FusionTicket database.
+- Create new database using your host control panel or a MySQL client like [http://www.phpmyadmin.net|phpMyAdmin] and create an empty FusionTicket database.
 - Download the latest stable Beta archive Fusion Ticket (6.4 as opensource, or 7.x for donators)
 - Decompress it somewhere in the web root path of your web server. This produces a directory called Fusionticket, or unzip it on your computer and FTP it to your hostroot. You can rename the basedirectory if you like.
 - Set the following folders to writable:
