@@ -21,7 +21,7 @@ At the end, select the price currency and optional logo. The logo will be upload
 
 Set some site- and country-specific settings in this part.
 
-  * **Security:**
+  * **Security**
   * **Create SEO URL's:** Use Search Engine Optimized Url's to increase your ranking in the search result pages.
   * **Theme name:** Select the desired template for the webshop.
   * **Time format:** Select the desired time notation for the site and templates.
@@ -38,22 +38,19 @@ Set some site- and country-specific settings in this part.
 
 When users order tickets, the system locks the places in the database while they are continuing the wizard, preventing other users from ordering the same places again. If the order isn't completed with success (browser closed, time-out, not paid on time, ...), the tickets will be automatically released after some time and re-offered for sale. Set the cleaning param's here.
 
-  * **Last time runned:** Displays the last time the cleanup procedure has runned
+  * **Last time runned:** Displays the last time the cleanup procedure has runned.
   * **Cleanup check interval:** How many times does the cleaning needs to be triggered before the actual cleaning takes place?
-  * **Check for Unpaid POS orders?:** Remove overtime orders from POS that aren't yet flagged as 'paid'
-  * **Global delete unpaid orders:** Automatically remove all overtime orders that aren't flagged as 'paid'
-  * **Delete Unpaid POS orders:** Should the cleaning also remove overtime orders from POS that aren'n yet flagged as 'paid'
+  * **Check for Unpaid POS orders?:** Remove overtime orders from POS that aren't yet flagged as 'paid'.
+  * **Global delete unpaid orders:** Automatically remove all overtime orders that aren't flagged as 'paid'.
+  * **Delete Unpaid POS orders:** Should the cleaning also remove overtime orders from POS that aren'n yet flagged as 'paid'.
   * **Database Cart Timeout:** Set the available seconds before a reserved seat is returned to sale in the database. The Database Cart Timeout must be larger than the Shopping Cart Timeout to prevent re-selling of tickets to an other patron while still in the cart of the first! 
   * **Shopping Cart timeout:** Set the available seconds before a reserved seat is removed from the Shopping Cart in the patron's browser.
 
-[[#configuration options|[top]]]
-=====  Ordering  =====
+## Ordering
 
 In this section, you can set the configuration depending the order-policy of the ticketing site. Set all limits and requirements of the visitor here.
 
 FusionTicket provides different modes of login for users ordering tickets. You can restrict ordering from guest without registration until registered and confirmed people only. Check the required 'User Checkout Level' that fits your need in the ordering configuration settings page.
-
-[[#startup configuration|[top]]]
 
   * **User checkout level:** Login policy for ordering tickets. FT offers different modes of login for ordering tickets. Select the one that fits your need!
     * **Restrict Cart to Members:** Users need to register and activate their account by a link, send by mail, BEFORE they can order any tickets.
