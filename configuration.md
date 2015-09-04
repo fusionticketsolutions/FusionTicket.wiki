@@ -1,26 +1,25 @@
-====== Configuration Options ======
-
 Before using FT and adding events, besides configuration, you also need to set the User Management, Templates, Order Handling and Venues. This page handles the general system settings for Fusion Ticket Beta 7.1. 
 
 After login, go to Home / Configuration and check if all settings are according your taste. Next groups of items are available and will be explained on this page more deeply:
 
-  * [[#merchant details|Merchant Details]]
-  * [[#common|Common]]
-  * [[#auto-cleanup|Auto-cleanup]]
-  * [[#ordering|Ordering]]
-  * [[#upload settings|Upload settings]]
-  * [[#mail settings|Mail settings]]
-  * [[#manguage|Language]]
-  * [[#google ads|Google ads]]
+  * [Merchant Details](#merchant details)
+  * [Common](#common)
+  * [Auto-cleanup](#auto-cleanup)
+  * [Ordering](#ordering)
+  * [Upload settings](#upload settings)
+  * [Mail settings](#mail settings)
+  * [Language](#manguage)
+  * [Google ads](#google ads)
 
-=====  Merchant Details  =====
+## Merchant Details
 
 Add all your common ticket-site details here. This information will be used on the website, in email and in HTML2PDF templates.
 
 At the end, select the price currency and optional logo. The logo will be uploaded into the ../files/ directory.
 
-[[#configuration options|[top]]]
-=====  Common  =====
+[top](#configuration options)
+
+## Common
 
 Set some site- and country-specific settings in this part.
 
