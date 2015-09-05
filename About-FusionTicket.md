@@ -1,5 +1,3 @@
-# About FusionTicket
-
 ## It's all about PHP My Ticket
 The Fusion Ticket Project was initiated in early 2007 by Christopher Jenkins from PHP My Ticket (phpmyticket.org is no longer functioning)
 
