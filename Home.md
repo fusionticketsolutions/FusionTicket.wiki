@@ -55,5 +55,5 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [[new_pluginsystem|Building plugins]]
 * [[model_development|Model development]]
 * [[tech_manual|Techical manual]]
-
+* [test wiki](test/wiki)
 * [[testme:start|test side]]
