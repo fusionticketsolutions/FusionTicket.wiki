@@ -5,7 +5,7 @@ Fusion Ticket is open source online ticketing / advanced sales software for any 
 
 This is the main Fusion Ticket Wiki Please add as much documentation as possible under the following sections:
 ## Beginning
-* [About Fusion Ticket](about)
+* [[About Fusion Ticket]]
 * [Version information](versions)
 * [Installation](install)
   * [Requirements](requirements)
