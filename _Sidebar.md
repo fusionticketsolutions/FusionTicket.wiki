@@ -1,4 +1,4 @@
 ## Speed links
-
--  [[Home]]
+Introduction
+-  [[Main Page|Home]]
 -  [[About FusionTicket]]
