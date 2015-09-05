@@ -1,4 +1,4 @@
-<!-- --- title: New Title -->
+<!-- --- title: New Title -->[[_TOC_]]
 # Fusion Ticket's new User Manual
 [[images/atom.gif]]
 Fusion Ticket is open source online ticketing / advanced sales software for any kind of event - festivals, theaters, sports, clubs, parties, education and more. Features include online ticket sales and offline sale points, e-tickets with barcode, full customization with templates, ticket taker support and much more.
@@ -56,5 +56,5 @@ This is the main Fusion Ticket Wiki Please add as much documentation as possible
 * [[new_pluginsystem|Building plugins]]
 * [[model_development|Model development]]
 * [[tech_manual|Techical manual]]
-* [test wiki](test/wiki)
+* [test wiki](/test/wiki)
 * [[testme:start|test side]]
