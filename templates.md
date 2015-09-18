@@ -5,7 +5,8 @@ In FusionTicket, you can create your own email and document templates to modify 
 * **[HTML2PDF](html2pdf)**: Event-specific PDF files with info or tickets to send as attachement with the emails
 * **[Webshop tpl files](TPL files)**: Frontend can be redesigned when altering the *.tpl files in the templates directory using the Smarty language.
 
-{{Image:templates.jpg}}
+[[image/templates.jpg]]
+[[images/atom.gif|height=16px]]
 
 The green check at front of a template indicates it has been successfully compiled and is ready for use. You can compile an individual template by editing it with the {{Image:edit.gif}} icon and clicking on the "Save" button. Errors will be displayed in the header of the page.
 
