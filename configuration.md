@@ -91,7 +91,7 @@ Change the SMTP mailing settings here. When empty, FusionTicket will use the php
 By default, FusionTicket will be installed in english version. You can change the language in this topic.
 
 * **Language:** Set the language code of the translation file to use. This file can be found (or added) in the ../includes/lang/ folder. Search for lang_xx.inc, with xx = languagecode.
-* **Language Names:**
+* **Language Names**
 * **Event type:** Add all possible types of events that your site will sale tickets for. You can select the type from a listing when creating an Event.
 * **Event Group:** Split your events in categories by creating groups here. You can select the group from a list in the Event configuration pages.
 
@@ -102,9 +102,3 @@ The template has two vertical bars with Google advertisements in it. When you ha
 * **Google ads client is [pub-...]:** Add your publicity account number here
 * **Slot ID left ads:** Id for the left ad box
 * **Slot ID right ads:** Id for the right ad box
-
-[[Admin|<< Back to Admin Menu]]
-
-[[start|<< Back to Index]]
-
-[[#configuration options|[top]]]
