@@ -47,11 +47,9 @@ More information about the format of this template can be found in [[Formatting|
 Together with the email, you can also attach a PDF file with all the info or with the tickets that the user can print for entering the event without having to pass the desk. They are also stored in the database and can be used when selected in the Event page.
 
 Fusion Ticket uses HTML2PDF engine to create the pdf templates. Pdf2 templates are used in the invoice/receipt fields.
-\\
-\\
-[[images/pdf_oh_ss.gif]]\\
-\\
-\\
+
+[[images/pdf_oh_ss.gif]]
+
 Fusion Ticket comes with three pdf templates ready to use; Invoice, Reciept, and Ticket. They are created using the Smarty lib for dynamic content and HTML2PDF lib to generate them. To learn how to customize your own pdf templates please visit the [[http://html2pdf.fr/en/default|HTML2PDF]] website for complete documentation.
 
 ## TPL Files
