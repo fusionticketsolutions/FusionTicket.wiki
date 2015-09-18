@@ -9,16 +9,18 @@ In FusionTicket, you can create your own email and document templates to modify 
 
 The green check at front of a template indicates it has been successfully compiled and is ready for use. You can compile an individual template by editing it with the [[images/edit.gif]] icon and clicking on the "Save" button. Errors will be displayed in the header of the page.
 
+[[images/save.gif]]
+
 Templates can be viewed by clicking on the [[images/view.gif]] icon. The data used in the view is sample data to improve the template's proposition. It does not represent an actual order in your system. 
 
 ## System email
 
 These pre-defigned emails are used by the system for standard actions. They can't be renamed or removed and are stored in the database. You can dough edit them to translate or style the message as you like. Goto Admin - Templates - System email.
 
-  * **forgot_passwd:** Will be sent to users if they forget their password.
-  * **Signup_email :** Will be sent to new users to activate their registration
+* **forgot_passwd:** Will be sent to users if they forget their password.
+* **Signup_email:** Will be sent to new users to activate their registration.
 
-More information about the format of this template can be found in [[Formatting|Formatting Email Templates]].
+More information about the format of this template can be found in [Formatting Email Templates](Formatting).
 
 ## Event email
 
