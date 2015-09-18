@@ -7,9 +7,9 @@ In FusionTicket, you can create your own email and document templates to modify 
 
 [[images/templates.jpg]]
 
-The green check at front of a template indicates it has been successfully compiled and is ready for use. You can compile an individual template by editing it with the {{Image:edit.gif}} icon and clicking on the "Save" button. Errors will be displayed in the header of the page.
+The green check at front of a template indicates it has been successfully compiled and is ready for use. You can compile an individual template by editing it with the [[images/edit.gif]] icon and clicking on the "Save" button. Errors will be displayed in the header of the page.
 
-Templates can be viewed by clicking on the {{Image:view.gif}} icon. The data used in the view is sample data to improve the template's proposition. It does not represent an actual order in your system. 
+Templates can be viewed by clicking on the [[images/view.gif]] icon. The data used in the view is sample data to improve the template's proposition. It does not represent an actual order in your system. 
 
 =====  System email  =====
 
