@@ -36,6 +36,7 @@ Create your own specific mail messages that will be send by the system depending
     * Marks order as 'Sent'
 
 Are used in Order Handling:
+
 [[images/email_list.gif]]
 
 ----
