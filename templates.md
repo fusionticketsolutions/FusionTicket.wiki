@@ -9,8 +9,6 @@ In FusionTicket, you can create your own email and document templates to modify 
 
 The green check at front of a template indicates it has been successfully compiled and is ready for use. You can compile an individual template by editing it with the [[images/edit.gif]] icon and clicking on the "Save" button. Errors will be displayed in the header of the page.
 
-[[images/save.gif]]
-
 Templates can be viewed by clicking on the [[images/view.gif]] icon. The data used in the view is sample data to improve the template's proposition. It does not represent an actual order in your system. 
 
 ## System email
@@ -26,16 +24,16 @@ More information about the format of this template can be found in [Formatting E
 
 Create your own specific mail messages that will be send by the system depending the status of the order; emails can be automatically send for confirmation of the reservation, confirmation of payment and for sending the tickets. These templates are stored in the database and can be used when selected in the Order handling. The ticket template can be selected in the Event page too.
 
-  * Reserved_Invoice_Attached
-    * Confirms order
-    * Attaches Invoice_pdf2
-    * Marks tickets as 'Not Sent'
-  * Order_Confirmed
-    * Confirms order.
-  * Tickets_Attached
-    * Confirms order
-    * Attaches tickets
-    * Marks order as 'Sent'
+* Reserved_Invoice_Attached
+  * Confirms order
+  * Attaches Invoice_pdf2
+  * Marks tickets as 'Not Sent'
+* Order_Confirmed
+  * Confirms order
+* Tickets_Attached
+  * Confirms order
+  * Attaches tickets
+  * Marks order as 'Sent'
 
 Are used in Order Handling:
 
@@ -43,7 +41,7 @@ Are used in Order Handling:
 
 ----
 
-More information about the format of this template can be found in [[Formatting|Formatting Email Templates]].
+More information about the format of this template can be found in [Formatting Email Templates](Formatting).
 
 ## Html2PDF
 
@@ -53,18 +51,18 @@ Fusion Ticket uses HTML2PDF engine to create the pdf templates. Pdf2 templates a
 
 [[images/pdf_oh_ss.gif]]
 
-Fusion Ticket comes with three pdf templates ready to use; Invoice, Reciept, and Ticket. They are created using the Smarty lib for dynamic content and HTML2PDF lib to generate them. To learn how to customize your own pdf templates please visit the [[http://html2pdf.fr/en/default|HTML2PDF]] website for complete documentation.
+Fusion Ticket comes with three pdf templates ready to use; Invoice, Receipt, and Ticket. They are created using the Smarty lib for dynamic content and HTML2PDF lib to generate them. To learn how to customize your own pdf templates please visit the [HTML2PDF](http://html2pdf.fr/en/default) website for complete documentation.
 
 ## TPL Files
 
-It actually doesn't fit in the same category as previous three items, but you can also change the look and feel of the webshop and POS (Point of Sale). These site templates arn't stored in the database but as files, stored in the ../includes/templates/web path. Fusion Ticket uses the [[http://www.smarty.net|Smarty]] template engine to render the pages. Check their website for more info about the usage.
+It actually doesn't fit in the same category as previous three items, but you can also change the look and feel of the webshop and POS (Point of Sale). These site templates arn't stored in the database but as files, stored in the ../includes/templates/web path. Fusion Ticket uses the [Smarty](http://www.smarty.net) template engine to render the pages. Check their website for more info about the usage.
 
 When altering some tpl files, you should first copy the original file into the includes/templates/web/custom or pos/custom directory. If FusionTicket loads a file, it first checks these locations before loading the default template file.
 
 ## Import and Export Templates
 
-If you do not have sample templates installed, then go to [[Export/Import|Import/Export]] for instructions on how to do this.
+If you do not have sample templates installed, then go to [Export/Import](Import/Export) for instructions on how to do this.
 
-[[order|<< Back to Order Handling]]
+[<< Back to Order Handling](order)
 
-[[Admin|<< Back to Admin]]
+[<< Back to Admin](Admin)
