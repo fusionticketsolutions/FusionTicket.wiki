@@ -4,12 +4,12 @@ After login, go to Home / Configuration and check if all settings are according 
 
   * [Merchant Details](#user-content-merchant-details)
   * [Common](#user-content-common)
-  * [Auto-cleanup](#auto-cleanup)
-  * [Ordering](#ordering)
-  * [Upload settings](#upload settings)
-  * [Mail settings](#mail settings)
-  * [Language](#manguage)
-  * [Google ads](#google ads)
+  * [Auto-cleanup](#user-content-auto-cleanup)
+  * [Ordering](#user-content-ordering)
+  * [Upload settings](#user-content-upload settings)
+  * [Mail settings](#user-content-mail-settings)
+  * [Language](#user-content-language)
+  * [Google ads](#user-content-google-ads)
 
 ## Merchant Details
 
