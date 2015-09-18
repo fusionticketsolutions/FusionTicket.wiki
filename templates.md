@@ -1,9 +1,9 @@
 In FusionTicket, you can create your own email and document templates to modify them to your home-style. The Admin - Templates page contains all predefined stuff, divided in four categories:
 
-* **[System email](system email):** Information emails that are used by the system on registering or resending a password.
-* **[Event email](event email):** Event-specific emails, selected in Order Handling
-* **[HTML2PDF](html2pdf):** Event-specific PDF files with info or tickets to send as attachement with the emails
-* **[Webshop tpl files](TPL files):** Frontend can be redesigned when altering the *.tpl files in the templates directory using the Smarty language.
+* **[System email](#user-content-system-email):** Information emails that are used by the system on registering or resending a password.
+* **[Event email](#user-content-event-email):** Event-specific emails, selected in Order Handling
+* **[HTML2PDF](#user-content-html2pdf):** Event-specific PDF files with info or tickets to send as attachement with the emails
+* **[Webshop tpl files](#user-content-tpl-files):** Frontend can be redesigned when altering the *.tpl files in the templates directory using the Smarty language.
 
 [[images/templates.jpg]]
 
@@ -36,7 +36,7 @@ Create your own specific mail messages that will be send by the system depending
     * Marks order as 'Sent'
 
 Are used in Order Handling:
-{{Image:email_list.gif}}
+[[images/email_list.gif]]
 
 ----
 
@@ -49,7 +49,7 @@ Together with the email, you can also attach a PDF file with all the info or wit
 Fusion Ticket uses HTML2PDF engine to create the pdf templates. Pdf2 templates are used in the invoice/receipt fields.
 \\
 \\
-{{image:pdf_oh_ss.gif}}\\
+[[images/pdf_oh_ss.gif]]\\
 \\
 \\
 Fusion Ticket comes with three pdf templates ready to use; Invoice, Reciept, and Ticket. They are created using the Smarty lib for dynamic content and HTML2PDF lib to generate them. To learn how to customize your own pdf templates please visit the [[http://html2pdf.fr/en/default|HTML2PDF]] website for complete documentation.
