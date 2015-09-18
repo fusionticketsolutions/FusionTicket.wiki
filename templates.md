@@ -1,9 +1,9 @@
 In FusionTicket, you can create your own email and document templates to modify them to your home-style. The Admin - Templates page contains all predefined stuff, divided in four categories:
 
-* **[System email](system email)**: Information emails that are used by the system on registering or resending a password.
-* **[Event email](event email)**: Event-specific emails, selected in Order Handling
-* **[HTML2PDF](html2pdf)**: Event-specific PDF files with info or tickets to send as attachement with the emails
-* **[Webshop tpl files](TPL files)**: Frontend can be redesigned when altering the *.tpl files in the templates directory using the Smarty language.
+* **[System email](system email):** Information emails that are used by the system on registering or resending a password.
+* **[Event email](event email):** Event-specific emails, selected in Order Handling
+* **[HTML2PDF](html2pdf):** Event-specific PDF files with info or tickets to send as attachement with the emails
+* **[Webshop tpl files](TPL files):** Frontend can be redesigned when altering the *.tpl files in the templates directory using the Smarty language.
 
 [[images/templates.jpg]]
 
