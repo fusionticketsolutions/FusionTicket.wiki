@@ -11,7 +11,7 @@ The green check at front of a template indicates it has been successfully compil
 
 Templates can be viewed by clicking on the [[images/view.gif]] icon. The data used in the view is sample data to improve the template's proposition. It does not represent an actual order in your system. 
 
-=====  System email  =====
+## System email
 
 These pre-defigned emails are used by the system for standard actions. They can't be renamed or removed and are stored in the database. You can dough edit them to translate or style the message as you like. Goto Admin - Templates - System email.
 
@@ -20,7 +20,7 @@ These pre-defigned emails are used by the system for standard actions. They can'
 
 More information about the format of this template can be found in [[Formatting|Formatting Email Templates]].
 
-=====  Event email  =====
+## Event email
 
 Create your own specific mail messages that will be send by the system depending the status of the order; emails can be automatically send for confirmation of the reservation, confirmation of payment and for sending the tickets. These templates are stored in the database and can be used when selected in the Order handling. The ticket template can be selected in the Event page too.
 
@@ -42,7 +42,7 @@ Are used in Order Handling:
 
 More information about the format of this template can be found in [[Formatting|Formatting Email Templates]].
 
-=====  Html2PDF  =====
+## Html2PDF
 
 Together with the email, you can also attach a PDF file with all the info or with the tickets that the user can print for entering the event without having to pass the desk. They are also stored in the database and can be used when selected in the Event page.
 
@@ -54,12 +54,13 @@ Fusion Ticket uses HTML2PDF engine to create the pdf templates. Pdf2 templates a
 \\
 Fusion Ticket comes with three pdf templates ready to use; Invoice, Reciept, and Ticket. They are created using the Smarty lib for dynamic content and HTML2PDF lib to generate them. To learn how to customize your own pdf templates please visit the [[http://html2pdf.fr/en/default|HTML2PDF]] website for complete documentation.
 
-=====  TPL Files  =====
+## TPL Files
 
 It actually doesn't fit in the same category as previous three items, but you can also change the look and feel of the webshop and POS (Point of Sale). These site templates arn't stored in the database but as files, stored in the ../includes/templates/web path. Fusion Ticket uses the [[http://www.smarty.net|Smarty]] template engine to render the pages. Check their website for more info about the usage.
 
 When altering some tpl files, you should first copy the original file into the includes/templates/web/custom or pos/custom directory. If FusionTicket loads a file, it first checks these locations before loading the default template file.
-=====  Import and Export Templates  =====
+
+## Import and Export Templates
 
 If you do not have sample templates installed, then go to [[Export/Import|Import/Export]] for instructions on how to do this.
 
