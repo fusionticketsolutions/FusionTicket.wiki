@@ -2,7 +2,7 @@ Before using FT and adding events, besides configuration, you also need to set t
 
 After login, go to Home / Configuration and check if all settings are according your taste. Next groups of items are available and will be explained on this page more deeply:
 
-  * [Merchant Details](#merchant)
+  * [Merchant Details](#user-content-merchant-details)
   * [Common](#common)
   * [Auto-cleanup](#auto-cleanup)
   * [Ordering](#ordering)
@@ -11,7 +11,7 @@ After login, go to Home / Configuration and check if all settings are according 
   * [Language](#manguage)
   * [Google ads](#google ads)
 
-## Merchant Details<a id="merchant">
+## Merchant Details
 
 Add all your common ticket-site details here. This information will be used on the website, in email and in HTML2PDF templates.
 
