@@ -3,7 +3,7 @@ Before using FT and adding events, besides configuration, you also need to set t
 After login, go to Home / Configuration and check if all settings are according your taste. Next groups of items are available and will be explained on this page more deeply:
 
   * [Merchant Details](#user-content-merchant-details)
-  * [Common](#common)
+  * [Common](#user-content-common)
   * [Auto-cleanup](#auto-cleanup)
   * [Ordering](#ordering)
   * [Upload settings](#upload settings)
