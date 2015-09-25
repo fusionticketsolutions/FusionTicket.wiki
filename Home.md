@@ -15,46 +15,46 @@ This is the main FusionTicket Wiki Please add as much documentation as possible 
 * [Problems](problems)
 
 ## Configurate
-* [Login](Login)
+* [Login](login)
 * [Configuration settings](configuration)
-* [[User Management]] - Special users to administer the system
-* [[templates|Templates]] - Design your own visual layer
-* [[handlings]] - Order Handling
-* [[Quick Start]] - An overview for the first time user
-* [[Chronology]] - Chronology of an Event
-* [[The Event]] 
-* [[Shop online]] 
-* [[View and Process Orders ]]
-* [[The Box Office (pos)]] 
-* [[Ticket Taker]] 
-* [[After the Event]] 
-* [[Admin]] - Admin Control Panel 
-* [[POS]] - Point of sale or Box Office
-* [[Shop]] - Online Interface
-* [[TicketTakers]] - Control Interface for accepting tickets
-* [[Setup]]
-* Online Ticket Control
-* Offline Ticket control
-* Advanced Coding
-* [[Language]]
-* [[Themes]]
-* [[Time and Date]]
-* [[TPL files]]
-* [[Maintenance and Backup]] - Keep your system into shape
-* [[KnownProblems]] - Known Problems
-* [[Glossary]] - A list of word usage
-* [[Tips and Tricks]] 
-* [[Seat Charts usage]]
-* [[Seatmap creation]]
-* [[Ticket Templates]]
-* [[Discounts]]
+* [User Management](user_management) - Special users to administer the system
+* [Templates](templates) - Design your own visual layer
+* [Handlings](handlings) - Order Handling
+* [Quick Start](quick_start) - An overview for the first time user
+* [Chronology](chronology) - Chronology of an Event
+* [The Event](the_event)
+* [Shop online](shop_online)
+* [View and Process Orders](view_and_process_orders)
+* [The Box Office (pos)](the_office_box)
+* [Ticket Taker](ticket_taker)
+* [After the Event](after_the_event)
+* [Admin](admin) - Admin Control Panel 
+* [POS](pos) - Point of sale or Box Office
+* [Shop](shop) - Online Interface
+* [TicketTakers](tickettakers) - Control Interface for accepting tickets
+* [Setup](setup)
+* [Online Ticket Control](online_ticket_control)
+* [Offline Ticket control](offline_ticket_control)
+* [Advanced Coding](advanced_coding)
+* [Language](language)
+* [Themes](themes)
+* [Time and Date](time_and_date)
+* [TPL files](tpl_files)
+* [Maintenance and Backup](maintenance_and_backup) - Keep your system into shape
+* [Known Problems](known_problems) - Known Problems
+* [Glossary](glossary) - A list of word usage
+* [Tips and Tricks](tips_and_tricks) 
+* [Seat Charts usage](seat_charts_usage)
+* [Seatmap creation](seatmap_creation)
+* [Ticket Templates](ticket_templates)
+* [Discounts](discounts)
 
 ## Developers Wiki
-* [[new_framework|New Framework]]
-* [[New_adminmanagment|New AdminManagment]] 
-* [[Handling_Management|Handling Management]]
-* [[new_pluginsystem|Building plugins]]
-* [[model_development|Model development]]
-* [[tech_manual|Techical manual]]
+* [New Framework](new_framework)
+* [New AdminManagment](new_adminmanagment)
+* [Handling Management](handling_management)
+* [Building plugins](new_pluginsystem)
+* [Model development](model_development)
+* [Technical manual](tech_manual)
 * [[/test/wiki]]
 * [[testme:start|test side]]
