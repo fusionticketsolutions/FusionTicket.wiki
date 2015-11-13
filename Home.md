@@ -17,9 +17,9 @@ This is the main FusionTicket Wiki Please add as much documentation as possible 
 ## Configurate
 * [Login](login)
 * [Configuration settings](configuration-settings)
-* [User Management](user_management) - Special users to administer the system
+* [User Management](user-management) - Special users to administer the system
 * [Templates](templates) - Design your own visual layer
-* [Handlings](handlings) - Order Handling
+* [Handling management](handling-management) - Order Handling
 * [Quick Start](quick_start) - An overview for the first time user
 * [Chronology](chronology) - Chronology of an Event
 * [The Event](the_event)
