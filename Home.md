@@ -7,11 +7,11 @@ This is the main FusionTicket Wiki Please add as much documentation as possible 
 ## Beginning
 * [About FusionTicket](about-fusionticket)
 * [Version Information](version-information)
-* [Installation](install)
-  * [Requirements](requirements)
-  * [Full Installation](full installation)
+* [Installation](installation)
+  * [Requirements](webserver-requirements)
+  * [Full Installation](full-installation)
   * [Upgrade](upgrade)
-  * [Set up your system](startup)
+  * [Set up your system](set-up-your-system)
 * [Problems](problems)
 
 ## Configurate
