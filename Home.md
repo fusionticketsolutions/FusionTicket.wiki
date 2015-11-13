@@ -20,7 +20,7 @@ This is the main FusionTicket Wiki Please add as much documentation as possible 
 * [User Management](user-management) - Special users to administer the system
 * [Templates](templates) - Design your own visual layer
 * [Handling management](handling-management) - Order Handling
-* [Quick Start](quick_start) - An overview for the first time user
+* [Quick start](quick-start) - An overview for the first time user
 * [Chronology](chronology) - Chronology of an Event
 * [The Event](the_event)
 * [Shop online](shop_online)
