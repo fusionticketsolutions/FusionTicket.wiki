@@ -1,6 +1,6 @@
 The server must have these programs/settings to run Fusion Ticket:
-* PHP version => 5.3.1, tested with 5.3.18. We do NOT support: PHP < 5.2.1 or > 5.4.0
-* MySQL version >5.0 with MySQLi is Mandatory. Tested with version 5.1.35 
+* PHP version => 5.4.1, tested with 5.4.23. We do NOT support: PHP < 5.3.1 or > 7.0.0
+* MySQL version > 5.0 with MySQLi is Mandatory. Tested with version 5.5.37 
 * Enable email support in PHP - Check email security settings.
 * Adobe Acrobat Reader (to view/print PDF files)
 * cURL should be enabled for some features (PayPal, Authorize.net) 
