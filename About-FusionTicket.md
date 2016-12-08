@@ -19,4 +19,4 @@ The 6.4 version was a major and sort of long-term-release, available as open-sou
 Today, dec '12 we released our latest 7.1 beta, solving a lot of speed issues in the 7.0 beta version. At the moment it's only available for our donators until a next major release will be arriving.
 
 ## The Future
-Although we're still working on the old, mainly modified and updated PHP codebase of MyTicket, we will be supporting it for the coming years. Newer versions are planned to create a cleaner more plug-in enabled web 2.0 version.
+The future is uncertain :)
